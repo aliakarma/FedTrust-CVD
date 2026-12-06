@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="FedTrust-CVD Footer Banner">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="1198" height="98" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="100" fill="url(#fBg)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#fLine)"/>
+    <circle cx="80" cy="1.5" r="3" fill="#22D3EE">
+      <animate attributeName="cx" values="80;1120;80" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700">FedTrust-CVD  •  v1.0.0</text>
+    <text x="600" y="70" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">Evidence-Bound Coordinated Vulnerability Disclosure  •  MIT License  •  Local Reference Artifact &amp; TLA+ Model</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="98" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
