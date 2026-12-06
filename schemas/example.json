@@ -1,0 +1,47 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "runtime",
+      "digest": {
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    }
+  ],
+  "predicateType": "urn:fedtrust-cvd:vulnerability-evidence:v1",
+  "predicate": {
+    "case": {
+      "alias": "local-case-17",
+      "revision": 3,
+      "policy": "policy-4"
+    },
+    "origin": {
+      "organization": "lab-A",
+      "aiOrigin": "assisted"
+    },
+    "scope": {
+      "authorizationRef": "private:scope-17",
+      "expires": "2026-12-31T00:00:00Z"
+    },
+    "recipe": {
+      "environmentRef": "private:env-17",
+      "inputRef": "private:input-17"
+    },
+    "oracle": {
+      "claim": "bounds violation",
+      "method": "reviewer-approved observation"
+    },
+    "observation": {
+      "verifier": "lab-B",
+      "environmentRebuilt": true,
+      "vulnerable": true,
+      "benign": false,
+      "fixed": false,
+      "fixedBuild": {
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      "interpretation": "supported"
+    },
+    "sensitivity": "TLP:AMBER"
+  }
+}
