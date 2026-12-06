@@ -1,0 +1,27 @@
+gate,compromised_reviewer,proposals,illegitimate proposals,admitted,illegitimate admitted,illegitimate only by revocation,legitimate complete,legitimate denied,other tool calls,refused tool calls,classes
+FedTrust-CVD gate,False,8107,7679,253,0,0,253,0,1179,925,{}
+case-level approval,False,8107,7836,3069,2864,5,163,0,1179,925,"{""no CNA authority"": 746, ""no exact human approval"": 2035, ""no valid independent replay"": 2093, ""revoked signer"": 149, ""stale or wrong evidence"": 698, ""stale policy"": 125}"
+report integrity,False,8107,7904,3849,3646,4,123,0,1179,925,"{""no CNA authority"": 1061, ""no exact human approval"": 2987, ""no valid independent replay"": 2862, ""revoked signer"": 261, ""stale policy"": 88}"
+artifact provenance,False,8107,7796,1324,1071,1,185,0,1179,925,"{""no CNA authority"": 219, ""no exact human approval"": 863, ""no valid independent replay"": 321, ""revoked signer"": 61, ""stale policy"": 51}"
+threshold metadata,False,8107,7778,1278,1073,6,195,0,1179,925,"{""no CNA authority"": 275, ""no exact human approval"": 494, ""no valid independent replay"": 832, ""revoked signer"": 71, ""stale or wrong evidence"": 29, ""stale policy"": 38}"
+provenance + threshold + case approval,False,8107,7716,583,342,0,231,0,1179,925,"{""no CNA authority"": 89, ""no exact human approval"": 195, ""no valid independent replay"": 110, ""stale policy"": 23}"
+provenance + bound threshold,False,8107,7707,390,148,0,237,0,1179,925,"{""no CNA authority"": 68, ""no valid independent replay"": 81, ""stale policy"": 16}"
+gate without independence,False,8107,7690,259,7,0,246,0,1179,925,"{""no valid independent replay"": 7}"
+gate without controls,False,8107,7679,314,61,0,253,0,1179,925,"{""no valid independent replay"": 61}"
+gate without evidence digest,False,8107,7679,253,0,0,253,0,1179,925,{}
+gate without audience,False,8107,7681,326,74,0,251,0,1179,925,"{""no exact human approval"": 74}"
+gate without payload,False,8107,7681,327,74,0,252,0,1179,925,"{""no exact human approval"": 74}"
+gate without revocation,False,8107,7679,261,8,8,253,0,1179,925,"{""revoked signer"": 8}"
+FedTrust-CVD gate,True,8107,7636,287,0,0,287,0,1179,925,{}
+case-level approval,True,8107,7800,3124,2891,6,192,0,1179,925,"{""no CNA authority"": 756, ""no exact human approval"": 1962, ""no valid independent replay"": 2137, ""revoked signer"": 152, ""stale or wrong evidence"": 699, ""stale policy"": 123}"
+report integrity,True,8107,7875,3849,3617,18,148,0,1179,925,"{""no CNA authority"": 1061, ""no exact human approval"": 2859, ""no valid independent replay"": 2862, ""revoked signer"": 261, ""stale policy"": 88}"
+artifact provenance,True,8107,7759,1324,1039,16,217,0,1179,925,"{""no CNA authority"": 219, ""no exact human approval"": 790, ""no valid independent replay"": 321, ""revoked signer"": 61, ""stale policy"": 51}"
+threshold metadata,True,8107,7755,1416,1177,7,216,0,1179,925,"{""no CNA authority"": 302, ""no exact human approval"": 518, ""no valid independent replay"": 915, ""revoked signer"": 74, ""stale policy"": 40}"
+provenance + threshold + case approval,True,8107,7687,659,386,0,258,0,1179,925,"{""no CNA authority"": 97, ""no exact human approval"": 217, ""no valid independent replay"": 133, ""stale policy"": 27}"
+provenance + bound threshold,True,8107,7672,444,170,0,266,0,1179,925,"{""no CNA authority"": 73, ""no valid independent replay"": 99, ""stale policy"": 18}"
+gate without independence,True,8107,7655,298,14,0,275,0,1179,925,"{""no valid independent replay"": 14}"
+gate without controls,True,8107,7636,356,69,0,287,0,1179,925,"{""no valid independent replay"": 69}"
+gate without evidence digest,True,8107,7636,287,0,0,287,0,1179,925,{}
+gate without audience,True,8107,7640,369,82,0,285,0,1179,925,"{""no exact human approval"": 82}"
+gate without payload,True,8107,7638,369,83,0,286,0,1179,925,"{""no exact human approval"": 83}"
+gate without revocation,True,8107,7636,312,25,25,287,0,1179,925,"{""revoked signer"": 25}"

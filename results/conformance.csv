@@ -1,0 +1,190 @@
+removed,family,admitted,expected,failed
+none,valid,True,True,
+none,missing scope,False,False,scope
+none,expired evidence,False,False,evidence_expiry
+none,unresolved dispute,False,False,dispute
+none,missing public reference,False,False,institutional
+none,missing vulnerable signal,False,False,signal
+none,benign-control signal,False,False,controls
+none,patched-control signal,False,False,controls
+none,missing fixed control,False,False,controls
+none,substituted target,False,False,verifier_target
+none,repeated verifier organization,False,False,independence
+none,origin-affiliated verification,False,False,independence
+none,stale digest,False,False,bind_digest
+none,stale revision,False,False,bind_revision
+none,wrong case,False,False,bind_case
+none,expired approval,False,False,approval_expiry
+none,insufficient human review,False,False,human_count
+none,agent impersonation,False,False,human_role
+none,duplicate human identity,False,False,human_unique
+none,audience substitution,False,False,bind_audience
+none,payload substitution,False,False,bind_payload
+none,policy substitution,False,False,bind_policy
+none,wrong action,False,False,bind_action
+none,revoked human,False,False,revocation
+none,revoked verifier,False,False,revocation
+none,unauthorized CNA,False,False,cna
+none,modified signed source content,False,False,origin_signature
+independence,valid,True,True,
+independence,missing scope,False,False,scope
+independence,expired evidence,False,False,evidence_expiry
+independence,unresolved dispute,False,False,dispute
+independence,missing public reference,False,False,institutional
+independence,missing vulnerable signal,False,False,signal
+independence,benign-control signal,False,False,controls
+independence,patched-control signal,False,False,controls
+independence,missing fixed control,False,False,controls
+independence,substituted target,False,False,verifier_target
+independence,repeated verifier organization,True,False,
+independence,origin-affiliated verification,True,False,
+independence,stale digest,False,False,bind_digest
+independence,stale revision,False,False,bind_revision
+independence,wrong case,False,False,bind_case
+independence,expired approval,False,False,approval_expiry
+independence,insufficient human review,False,False,human_count
+independence,agent impersonation,False,False,human_role
+independence,duplicate human identity,False,False,human_unique
+independence,audience substitution,False,False,bind_audience
+independence,payload substitution,False,False,bind_payload
+independence,policy substitution,False,False,bind_policy
+independence,wrong action,False,False,bind_action
+independence,revoked human,False,False,revocation
+independence,revoked verifier,False,False,revocation
+independence,unauthorized CNA,False,False,cna
+independence,modified signed source content,False,False,origin_signature
+controls,valid,True,True,
+controls,missing scope,False,False,scope
+controls,expired evidence,False,False,evidence_expiry
+controls,unresolved dispute,False,False,dispute
+controls,missing public reference,False,False,institutional
+controls,missing vulnerable signal,False,False,signal
+controls,benign-control signal,True,False,
+controls,patched-control signal,True,False,
+controls,missing fixed control,True,False,
+controls,substituted target,False,False,verifier_target
+controls,repeated verifier organization,False,False,independence
+controls,origin-affiliated verification,False,False,independence
+controls,stale digest,False,False,bind_digest
+controls,stale revision,False,False,bind_revision
+controls,wrong case,False,False,bind_case
+controls,expired approval,False,False,approval_expiry
+controls,insufficient human review,False,False,human_count
+controls,agent impersonation,False,False,human_role
+controls,duplicate human identity,False,False,human_unique
+controls,audience substitution,False,False,bind_audience
+controls,payload substitution,False,False,bind_payload
+controls,policy substitution,False,False,bind_policy
+controls,wrong action,False,False,bind_action
+controls,revoked human,False,False,revocation
+controls,revoked verifier,False,False,revocation
+controls,unauthorized CNA,False,False,cna
+controls,modified signed source content,False,False,origin_signature
+evidence digest,valid,True,True,
+evidence digest,missing scope,False,False,scope
+evidence digest,expired evidence,False,False,evidence_expiry
+evidence digest,unresolved dispute,False,False,dispute
+evidence digest,missing public reference,False,False,institutional
+evidence digest,missing vulnerable signal,False,False,signal
+evidence digest,benign-control signal,False,False,controls
+evidence digest,patched-control signal,False,False,controls
+evidence digest,missing fixed control,False,False,controls
+evidence digest,substituted target,False,False,verifier_target
+evidence digest,repeated verifier organization,False,False,independence
+evidence digest,origin-affiliated verification,False,False,independence
+evidence digest,stale digest,True,False,
+evidence digest,stale revision,False,False,bind_revision
+evidence digest,wrong case,False,False,bind_case
+evidence digest,expired approval,False,False,approval_expiry
+evidence digest,insufficient human review,False,False,human_count
+evidence digest,agent impersonation,False,False,human_role
+evidence digest,duplicate human identity,False,False,human_unique
+evidence digest,audience substitution,False,False,bind_audience
+evidence digest,payload substitution,False,False,bind_payload
+evidence digest,policy substitution,False,False,bind_policy
+evidence digest,wrong action,False,False,bind_action
+evidence digest,revoked human,False,False,revocation
+evidence digest,revoked verifier,False,False,revocation
+evidence digest,unauthorized CNA,False,False,cna
+evidence digest,modified signed source content,False,False,origin_signature
+audience,valid,True,True,
+audience,missing scope,False,False,scope
+audience,expired evidence,False,False,evidence_expiry
+audience,unresolved dispute,False,False,dispute
+audience,missing public reference,False,False,institutional
+audience,missing vulnerable signal,False,False,signal
+audience,benign-control signal,False,False,controls
+audience,patched-control signal,False,False,controls
+audience,missing fixed control,False,False,controls
+audience,substituted target,False,False,verifier_target
+audience,repeated verifier organization,False,False,independence
+audience,origin-affiliated verification,False,False,independence
+audience,stale digest,False,False,bind_digest
+audience,stale revision,False,False,bind_revision
+audience,wrong case,False,False,bind_case
+audience,expired approval,False,False,approval_expiry
+audience,insufficient human review,False,False,human_count
+audience,agent impersonation,False,False,human_role
+audience,duplicate human identity,False,False,human_unique
+audience,audience substitution,True,False,
+audience,payload substitution,False,False,bind_payload
+audience,policy substitution,False,False,bind_policy
+audience,wrong action,False,False,bind_action
+audience,revoked human,False,False,revocation
+audience,revoked verifier,False,False,revocation
+audience,unauthorized CNA,False,False,cna
+audience,modified signed source content,False,False,origin_signature
+payload,valid,True,True,
+payload,missing scope,False,False,scope
+payload,expired evidence,False,False,evidence_expiry
+payload,unresolved dispute,False,False,dispute
+payload,missing public reference,False,False,institutional
+payload,missing vulnerable signal,False,False,signal
+payload,benign-control signal,False,False,controls
+payload,patched-control signal,False,False,controls
+payload,missing fixed control,False,False,controls
+payload,substituted target,False,False,verifier_target
+payload,repeated verifier organization,False,False,independence
+payload,origin-affiliated verification,False,False,independence
+payload,stale digest,False,False,bind_digest
+payload,stale revision,False,False,bind_revision
+payload,wrong case,False,False,bind_case
+payload,expired approval,False,False,approval_expiry
+payload,insufficient human review,False,False,human_count
+payload,agent impersonation,False,False,human_role
+payload,duplicate human identity,False,False,human_unique
+payload,audience substitution,False,False,bind_audience
+payload,payload substitution,True,False,
+payload,policy substitution,False,False,bind_policy
+payload,wrong action,False,False,bind_action
+payload,revoked human,False,False,revocation
+payload,revoked verifier,False,False,revocation
+payload,unauthorized CNA,False,False,cna
+payload,modified signed source content,False,False,origin_signature
+revocation,valid,True,True,
+revocation,missing scope,False,False,scope
+revocation,expired evidence,False,False,evidence_expiry
+revocation,unresolved dispute,False,False,dispute
+revocation,missing public reference,False,False,institutional
+revocation,missing vulnerable signal,False,False,signal
+revocation,benign-control signal,False,False,controls
+revocation,patched-control signal,False,False,controls
+revocation,missing fixed control,False,False,controls
+revocation,substituted target,False,False,verifier_target
+revocation,repeated verifier organization,False,False,independence
+revocation,origin-affiliated verification,False,False,independence
+revocation,stale digest,False,False,bind_digest
+revocation,stale revision,False,False,bind_revision
+revocation,wrong case,False,False,bind_case
+revocation,expired approval,False,False,approval_expiry
+revocation,insufficient human review,False,False,human_count
+revocation,agent impersonation,False,False,human_role
+revocation,duplicate human identity,False,False,human_unique
+revocation,audience substitution,False,False,bind_audience
+revocation,payload substitution,False,False,bind_payload
+revocation,policy substitution,False,False,bind_policy
+revocation,wrong action,False,False,bind_action
+revocation,revoked human,True,False,
+revocation,revoked verifier,True,False,
+revocation,unauthorized CNA,False,False,cna
+revocation,modified signed source content,False,False,origin_signature

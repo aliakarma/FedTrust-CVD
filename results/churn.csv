@@ -1,0 +1,8 @@
+change,whole_manifest,dependency_scoped,implemented_gate
+exploitation attempt reported,0,0,0
+root cause reinterpreted,4,2,4
+candidate fix replayed,4,3,0
+backport added to affected range,4,4,4
+advisory wording edited,4,2,2
+one downstream recipient added,4,1,1
+disclosure policy revised,4,4,4

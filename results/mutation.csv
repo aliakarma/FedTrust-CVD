@@ -1,0 +1,106 @@
+mutant,other_action_row,families,machine_generated,hand_coded,targeted
+"line 43: threshold 1->0: Policy(0, 1, flags=('contact_verified',))",True,False,True,True,True
+"line 43: clear flags: Policy(0, 1, flags=('contact_verified',))",True,False,False,True,True
+"line 44: threshold 1->0: Policy(0, 1, flags=('contact_verified',))",True,False,True,True,True
+"line 44: clear flags: Policy(0, 1, flags=('contact_verified',))",True,False,False,True,True
+"line 45: threshold 1->0: Policy(1, 1, signal=True, controls=1, flags=('vendor_respons",True,False,True,True,True
+"line 45: threshold 1->0: Policy(1, 1, signal=True, controls=1, flags=('vendor_respons",True,False,True,True,True
+"line 45: clear signal: Policy(1, 1, signal=True, controls=1, flags=('vendor_respons",True,False,True,True,True
+"line 45: clear controls: Policy(1, 1, signal=True, controls=1, flags=('vendor_respons",True,False,True,True,True
+"line 45: clear flags: Policy(1, 1, signal=True, controls=1, flags=('vendor_respons",True,False,False,True,True
+"line 47: threshold 1->0: Policy(0, 1, flags=('candidate_eligible',))",True,False,True,True,True
+"line 47: clear flags: Policy(0, 1, flags=('candidate_eligible',))",True,False,False,True,True
+"line 48: threshold 2->1: Policy(2, 2, signal=True, controls=2, flags=('recipients_rev",True,False,False,True,True
+"line 48: threshold 2->1: Policy(2, 2, signal=True, controls=2, flags=('recipients_rev",True,False,True,True,True
+"line 48: clear signal: Policy(2, 2, signal=True, controls=2, flags=('recipients_rev",True,False,True,True,True
+"line 48: clear controls: Policy(2, 2, signal=True, controls=2, flags=('recipients_rev",True,False,True,True,True
+"line 48: clear flags: Policy(2, 2, signal=True, controls=2, flags=('recipients_rev",True,False,False,True,True
+"line 49: threshold 1->0: Policy(1, 2, signal=True, controls=1, flags=('exception_reco",True,False,True,True,True
+"line 49: threshold 2->1: Policy(1, 2, signal=True, controls=1, flags=('exception_reco",True,False,True,True,True
+"line 49: clear signal: Policy(1, 2, signal=True, controls=1, flags=('exception_reco",True,False,True,True,True
+"line 49: clear controls: Policy(1, 2, signal=True, controls=1, flags=('exception_reco",True,False,True,True,True
+"line 49: clear flags: Policy(1, 2, signal=True, controls=1, flags=('exception_reco",True,False,False,True,True
+"line 51: threshold 2->1: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,False,True,True,True
+"line 51: threshold 2->1: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,True,True,True,True
+"line 51: clear signal: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,True,True,True,True
+"line 51: clear controls: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,True,True,True,True
+"line 51: clear cna: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,True,True,True,True
+"line 51: clear flags: Policy(2, 2, signal=True, controls=2, cna=True, flags=('refe",False,True,True,True,True
+"line 52: threshold 1->0: Policy(0, 1, roles=('oncall',), flags=('exploitation_signal'",True,False,True,True,True
+"line 52: clear flags: Policy(0, 1, roles=('oncall',), flags=('exploitation_signal'",True,False,False,True,True
+"line 52: clear dispute_blocks: Policy(0, 1, roles=('oncall',), flags=('exploitation_signal'",True,False,False,False,False
+line 69: remove not: not failed,False,True,True,True,True
+line 66: And->Or: n not in skip and (not ok),False,True,True,True,True
+line 66: NotIn->In: n not in skip,False,True,True,True,True
+line 66: remove not: not ok,False,True,True,True,True
+line 81: drop check 'origin_signature',False,True,True,True,True
+line 82: drop check 'origin_binding',False,False,False,True,True
+line 84: drop check 'verifier_signature',False,False,True,True,True
+line 85: drop check 'verifier_role',False,False,False,False,True
+line 86: drop check 'human_signature',False,False,True,True,True
+line 87: drop check 'human_role',False,True,True,True,True
+line 90: drop check 'scope',False,True,True,True,True
+line 91: drop check 'evidence_expiry',False,True,True,True,True
+line 92: drop check 'evidence_digest',False,False,False,False,True
+line 95: drop check 'verifier_binding',False,False,False,False,True
+line 97: drop check 'verifier_target',False,True,True,True,True
+line 98: drop check 'verifier_count',False,False,True,True,True
+line 112: drop check 'human_count',False,True,True,True,True
+line 113: drop check 'human_unique',False,True,True,True,True
+line 115: drop check 'approval_expiry',False,True,True,True,True
+line 116: drop check 'approval_window',False,False,False,True,True
+line 125: drop check 'dispute',False,True,True,True,True
+line 127: drop check 'revocation',False,True,True,True,True
+line 133: drop check 'institutional',False,True,True,True,True
+line 101: drop check 'independence',False,True,True,True,True
+line 103: drop check 'signal',False,True,True,True,True
+line 107: drop check 'controls',False,True,True,True,True
+line 120: drop check name,False,True,True,True,True
+line 124: drop check f'current_{field}',False,False,False,True,True
+line 131: drop check 'cna',False,True,True,True,True
+line 76: IsNot->Is: type(t) is not int,False,True,True,True,True
+"line 81: And->Or: reg.verify(origin, 'capsule') and same(origin['body'], cap)",False,False,True,True,True
+line 82: And->Or: reg.role(origin['signer']) == 'agent' and reg.org(origin['signer']) ==,False,False,False,True,True
+"line 84: all->any: all((reg.verify(v, 'observation') for v in vers))",False,False,True,True,True
+line 85: all->any: all((reg.role(v['signer']) == 'verifier' for v in vers)),False,False,False,True,True
+"line 86: all->any: all((reg.verify(a, 'approval') for a in hums))",False,False,True,True,True
+line 87: all->any: all((reg.role(a['signer']) in pol.roles for a in hums)),False,True,True,True,True
+line 90: Is->IsNot: cap['scope'] is True,False,True,True,True,True
+line 91: LtE->Lt: now <= cap['expires'],False,False,False,True,True
+"line 95: all->any: all((same([v['body'][k] for k in ('case', 'revision', 'digest')], [x[k",False,False,False,True,True
+"line 97: all->any: all((same(v['body']['target'], cap['target']) for v in vers))",False,False,False,True,True
+line 98: GtE->Gt: len(vers) >= pol.verifiers,False,True,True,True,True
+line 112: GtE->Gt: len(hums) >= pol.humans,False,True,True,True,True
+line 113: And->Or: len({a['signer'] for a in hums}) == len(hums) and len({reg.org(a['sign,False,False,True,True,True
+line 115: all->any: all((now <= a['body']['expires'] for a in hums)),False,False,False,True,True
+line 116: all->any: all((a['body']['not_before'] <= now for a in hums)),False,False,False,True,True
+line 125: Or->And: S['disputed'] is False or not pol.dispute_blocks,False,True,True,True,True
+line 127: remove not: not signers & set(R),False,True,True,True,True
+line 133: all->any: all((S['flags'].get(f) is True for f in pol.flags)),False,False,False,True,True
+line 82: Eq->NotEq: reg.role(origin['signer']) == 'agent',False,True,True,True,True
+line 83: Eq->NotEq: reg.org(origin['signer']) == cap['origin_org'],False,True,True,True,True
+line 101: And->Or: cap['origin_org'] not in orgs and len(set(orgs)) == len(orgs),False,True,True,True,True
+line 103: all->any: all((v['body']['vulnerable'] is True for v in vers)),False,False,False,True,True
+line 107: all->any: all((v['body']['benign'] is False and (v['body']['fixed'] is False if ,False,False,False,True,True
+line 113: Eq->NotEq: len({a['signer'] for a in hums}) == len(hums),False,True,True,True,True
+"line 114: GtE->Gt: len({reg.org(a['signer']) for a in hums}) >= min(pol.humans, len(hums)",False,True,True,True,True
+"line 120: all->any: all((same(a['body'][field], x[field]) for a in hums))",False,False,False,True,True
+line 125: Is->IsNot: S['disputed'] is False,False,True,True,True,True
+line 125: remove not: not pol.dispute_blocks,False,True,True,True,True
+"line 131: And->Or: cna is not None and reg.verify(cna, 'cna') and (reg.role(cna['signer']",False,True,True,True,True
+line 85: Eq->NotEq: reg.role(v['signer']) == 'verifier',False,True,True,True,True
+line 87: In->NotIn: reg.role(a['signer']) in pol.roles,False,True,True,True,True
+line 101: NotIn->In: cap['origin_org'] not in orgs,False,True,True,True,True
+line 101: Eq->NotEq: len(set(orgs)) == len(orgs),False,True,True,True,True
+line 115: LtE->Lt: now <= a['body']['expires'],False,False,False,True,True
+line 116: LtE->Lt: a['body']['not_before'] <= now,False,False,False,True,True
+line 126: And->Or: pol.cna and cna,False,False,False,False,True
+line 131: IsNot->Is: cna is not None,False,True,True,True,True
+line 131: Eq->NotEq: reg.role(cna['signer']) == 'cna',False,True,True,True,True
+line 133: Is->IsNot: S['flags'].get(f) is True,False,True,True,True,True
+line 103: Is->IsNot: v['body']['vulnerable'] is True,False,True,True,True,True
+line 107: And->Or: v['body']['benign'] is False and (v['body']['fixed'] is False if pol.c,False,True,True,True,True
+line 107: Is->IsNot: v['body']['benign'] is False,False,True,True,True,True
+line 108: GtE->Gt: pol.controls >= 2,False,True,True,True,True
+line 108: Is->IsNot: v['body']['fixed'] is False,False,True,True,True,True
+line 109: IsNot->Is: v['body']['fixed'] is not True,False,False,True,True,True

@@ -1,0 +1,35 @@
+config,broken,distinct_states,depth,counterexample_states
+full,none,2204688,12,
+"full, equivocating case service",none,4301712,12,
+unguarded execution,Fresh Unrevoked,,,8
+single corrupt gate,Consent Fresh Corroborated Institutional Unrevoked,,,4
+"4 gates, 1 corrupt, q=3",none,8503408,15,
+"4 gates, 2 corrupt, q=3",none,16766768,15,
+"4 gates, 3 corrupt, q=3",Consent Fresh Corroborated Institutional Unrevoked,,,6
+"4 gates, 1 corrupt, q=3, unguarded",Fresh Unrevoked,,,10
+drop bind_rev,none,2204688,12,
+drop bind_ev,none,2204688,12,
+drop bind_pol,Consent,,,8
+drop bind_act,Consent,,,7
+drop bind_aud,Consent,,,7
+drop bind_pay,Consent,,,8
+drop revocation,Consent Unrevoked,,,6
+drop role,Consent Unrevoked,,,6
+drop unique,Consent Unrevoked,,,7
+drop ver_binding,Corroborated,,,9
+drop controls,Corroborated,,,7
+drop origin,Corroborated,,,6
+drop distinct_org,Corroborated,,,6
+drop cna,Institutional,,,7
+drop cur_rev,none,2204688,12,
+drop cur_ev,none,2204688,12,
+drop cur_pol,Fresh,,,8
+"drop bind_rev, equivocating case service",none,4301712,12,
+"drop bind_ev, equivocating case service",Consent,,,8
+"drop ver_binding, equivocating case service",Corroborated,,,8
+"drop cur_rev, equivocating case service",none,4301712,12,
+"drop cur_ev, equivocating case service",Fresh,,,8
+drop bind_rev bind_ev,Consent,,,8
+drop cur_rev cur_ev,Fresh,,,8
+drop bind_pol cur_pol,Consent Fresh,,,8
+"vacuity check, NeverRuns must be violated",NeverRuns,,,7

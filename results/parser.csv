@@ -1,0 +1,11 @@
+document,strict,standard
+duplicate key,rejected,accepted
+float revision,rejected,accepted
+exponent revision,rejected,accepted
+NaN,rejected,accepted
+Infinity,rejected,accepted
+integer above 2^53,rejected,accepted
+lone surrogate,rejected,accepted
+invalid UTF-8,rejected,rejected
+trailing content,rejected,rejected
+deep nesting,rejected,crashed

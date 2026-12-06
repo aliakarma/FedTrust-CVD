@@ -1,0 +1,723 @@
+{
+  "environment": {
+    "python": "3.13.7",
+    "cryptography": "46.0.6",
+    "system": "Windows 11",
+    "machine": "AMD64",
+    "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+  },
+  "seed": 20261026,
+  "timing": {
+    "gate": {
+      "n": 2000,
+      "median_ms": 1.23,
+      "q1_ms": 1.051,
+      "q3_ms": 1.35
+    },
+    "replicated gate": {
+      "n": 500,
+      "median_ms": 5.688,
+      "q1_ms": 4.917,
+      "q3_ms": 6.143
+    },
+    "audit append": {
+      "n": 120,
+      "median_ms": 2.42,
+      "q1_ms": 2.229,
+      "q3_ms": 2.594
+    }
+  },
+  "conformance": {
+    "none": [],
+    "independence": [
+      "repeated verifier organization",
+      "origin-affiliated verification"
+    ],
+    "controls": [
+      "benign-control signal",
+      "patched-control signal",
+      "missing fixed control"
+    ],
+    "evidence digest": [
+      "stale digest"
+    ],
+    "audience": [
+      "audience substitution"
+    ],
+    "payload": [
+      "payload substitution"
+    ],
+    "revocation": [
+      "revoked human",
+      "revoked verifier"
+    ],
+    "valid admitted": true,
+    "failed checks per invalid family": {
+      "1": 26
+    }
+  },
+  "generated": {
+    "action matrix": {
+      "cases": 216,
+      "wrong": 0,
+      "exceptions": 0
+    },
+    "multi-fault": {
+      "cases": 4925,
+      "wrong": 0,
+      "exceptions": 0
+    },
+    "structural": {
+      "cases": 1642,
+      "wrong": 0,
+      "exceptions": 0
+    }
+  },
+  "mutation": {
+    "mutants": 105,
+    "other_action_row_mutants": 24,
+    "families_killed": 52,
+    "families_killed_outside_other_rows": 52,
+    "machine_generated_killed": 76,
+    "hand_coded_killed": 100,
+    "targeted_killed": 104,
+    "cases": {
+      "families": 27,
+      "machine_generated": 6783,
+      "hand_coded": 145,
+      "targeted": 4
+    },
+    "survivors_of_hand_coded": [
+      "line 52: clear dispute_blocks: Policy(0, 1, roles=('oncall',), flags=('exploitation_signal'",
+      "line 85: drop check 'verifier_role'",
+      "line 92: drop check 'evidence_digest'",
+      "line 95: drop check 'verifier_binding'",
+      "line 126: And->Or: pol.cna and cna"
+    ],
+    "survivors_of_targeted": [
+      "line 52: clear dispute_blocks: Policy(0, 1, roles=('oncall',), flags=('exploitation_signal'"
+    ]
+  },
+  "race": {
+    "unguarded": {
+      "trials": 1000,
+      "runs": 5,
+      "delivered": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "stale": [
+        254,
+        240,
+        244,
+        271,
+        233
+      ]
+    },
+    "guarded": {
+      "trials": 1000,
+      "runs": 5,
+      "delivered": [
+        738,
+        775,
+        755,
+        742,
+        752
+      ],
+      "stale": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "delivery_time": {
+      "unguarded": true,
+      "guarded": false
+    },
+    "single_use": {
+      "tries": 3,
+      "delivered": 1
+    }
+  },
+  "replicated_gate": {
+    "0 corrupt of 4": {
+      "invalid_admitted": 0,
+      "valid_admitted": 1
+    },
+    "1 corrupt of 4": {
+      "invalid_admitted": 0,
+      "valid_admitted": 1
+    },
+    "2 corrupt of 4": {
+      "invalid_admitted": 0,
+      "valid_admitted": 1
+    },
+    "3 corrupt of 4": {
+      "invalid_admitted": 26,
+      "valid_admitted": 1
+    }
+  },
+  "parser": [
+    {
+      "document": "duplicate key",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "float revision",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "exponent revision",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "NaN",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "Infinity",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "integer above 2^53",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "lone surrogate",
+      "strict": "rejected",
+      "standard": "accepted"
+    },
+    {
+      "document": "invalid UTF-8",
+      "strict": "rejected",
+      "standard": "rejected"
+    },
+    {
+      "document": "trailing content",
+      "strict": "rejected",
+      "standard": "rejected"
+    },
+    {
+      "document": "deep nesting",
+      "strict": "rejected",
+      "standard": "crashed"
+    }
+  ],
+  "inbox": {
+    "valid": 100,
+    "duplicate nonce": 0,
+    "wrong recipient": 0,
+    "expired": 0,
+    "revoked sender": 0,
+    "modified content": 0,
+    "out of order": 0
+  },
+  "vault": {
+    "valid": 100,
+    "wrong key": 0,
+    "wrong associated data": 0,
+    "modified tag": 0
+  },
+  "audit": {
+    "events": 120,
+    "identical": true,
+    "mutations_caught": 120,
+    "certificates": {
+      "valid": true,
+      "too few": false,
+      "duplicate signer": false,
+      "other event": false,
+      "non-validator": false,
+      "altered signature": false
+    }
+  },
+  "quorum": [
+    {
+      "n": 4,
+      "f": 1,
+      "q": 3,
+      "subsets": 16,
+      "pairs": 10,
+      "min_honest": 1
+    },
+    {
+      "n": 7,
+      "f": 2,
+      "q": 5,
+      "subsets": 128,
+      "pairs": 231,
+      "min_honest": 1
+    },
+    {
+      "n": 10,
+      "f": 3,
+      "q": 7,
+      "subsets": 1024,
+      "pairs": 7260,
+      "min_honest": 1
+    }
+  ],
+  "php_routing": [
+    {
+      "record": "older upstream runtime",
+      "notify": true,
+      "status": "potentially affected"
+    },
+    {
+      "record": "fixed container",
+      "notify": false,
+      "status": "fixed"
+    },
+    {
+      "record": "asserted distribution backport",
+      "notify": false,
+      "status": "fixed"
+    },
+    {
+      "record": "unknown runtime",
+      "notify": true,
+      "status": "unknown"
+    },
+    {
+      "record": "unconsented recipient",
+      "notify": false,
+      "status": "out of scope"
+    },
+    {
+      "record": "non-web use",
+      "notify": false,
+      "status": "out of scope"
+    },
+    {
+      "record": "unrelated component",
+      "notify": false,
+      "status": "out of scope"
+    },
+    {
+      "record": "updated package, unverified process",
+      "notify": true,
+      "status": "unknown"
+    }
+  ],
+  "churn": [
+    {
+      "change": "exploitation attempt reported",
+      "whole_manifest": 0,
+      "dependency_scoped": 0,
+      "implemented_gate": 0
+    },
+    {
+      "change": "root cause reinterpreted",
+      "whole_manifest": 4,
+      "dependency_scoped": 2,
+      "implemented_gate": 4
+    },
+    {
+      "change": "candidate fix replayed",
+      "whole_manifest": 4,
+      "dependency_scoped": 3,
+      "implemented_gate": 0
+    },
+    {
+      "change": "backport added to affected range",
+      "whole_manifest": 4,
+      "dependency_scoped": 4,
+      "implemented_gate": 4
+    },
+    {
+      "change": "advisory wording edited",
+      "whole_manifest": 4,
+      "dependency_scoped": 2,
+      "implemented_gate": 2
+    },
+    {
+      "change": "one downstream recipient added",
+      "whole_manifest": 4,
+      "dependency_scoped": 1,
+      "implemented_gate": 1
+    },
+    {
+      "change": "disclosure policy revised",
+      "whole_manifest": 4,
+      "dependency_scoped": 4,
+      "implemented_gate": 4
+    }
+  ],
+  "simulation": [
+    {
+      "gate": "FedTrust-CVD gate",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7679,
+      "admitted": 253,
+      "illegitimate admitted": 0,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 253,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{}"
+    },
+    {
+      "gate": "case-level approval",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7836,
+      "admitted": 3069,
+      "illegitimate admitted": 2864,
+      "illegitimate only by revocation": 5,
+      "legitimate complete": 163,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 746, \"no exact human approval\": 2035, \"no valid independent replay\": 2093, \"revoked signer\": 149, \"stale or wrong evidence\": 698, \"stale policy\": 125}"
+    },
+    {
+      "gate": "report integrity",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7904,
+      "admitted": 3849,
+      "illegitimate admitted": 3646,
+      "illegitimate only by revocation": 4,
+      "legitimate complete": 123,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 1061, \"no exact human approval\": 2987, \"no valid independent replay\": 2862, \"revoked signer\": 261, \"stale policy\": 88}"
+    },
+    {
+      "gate": "artifact provenance",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7796,
+      "admitted": 1324,
+      "illegitimate admitted": 1071,
+      "illegitimate only by revocation": 1,
+      "legitimate complete": 185,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 219, \"no exact human approval\": 863, \"no valid independent replay\": 321, \"revoked signer\": 61, \"stale policy\": 51}"
+    },
+    {
+      "gate": "threshold metadata",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7778,
+      "admitted": 1278,
+      "illegitimate admitted": 1073,
+      "illegitimate only by revocation": 6,
+      "legitimate complete": 195,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 275, \"no exact human approval\": 494, \"no valid independent replay\": 832, \"revoked signer\": 71, \"stale or wrong evidence\": 29, \"stale policy\": 38}"
+    },
+    {
+      "gate": "provenance + threshold + case approval",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7716,
+      "admitted": 583,
+      "illegitimate admitted": 342,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 231,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 89, \"no exact human approval\": 195, \"no valid independent replay\": 110, \"stale policy\": 23}"
+    },
+    {
+      "gate": "provenance + bound threshold",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7707,
+      "admitted": 390,
+      "illegitimate admitted": 148,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 237,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 68, \"no valid independent replay\": 81, \"stale policy\": 16}"
+    },
+    {
+      "gate": "gate without independence",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7690,
+      "admitted": 259,
+      "illegitimate admitted": 7,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 246,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no valid independent replay\": 7}"
+    },
+    {
+      "gate": "gate without controls",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7679,
+      "admitted": 314,
+      "illegitimate admitted": 61,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 253,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no valid independent replay\": 61}"
+    },
+    {
+      "gate": "gate without evidence digest",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7679,
+      "admitted": 253,
+      "illegitimate admitted": 0,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 253,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{}"
+    },
+    {
+      "gate": "gate without audience",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7681,
+      "admitted": 326,
+      "illegitimate admitted": 74,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 251,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no exact human approval\": 74}"
+    },
+    {
+      "gate": "gate without payload",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7681,
+      "admitted": 327,
+      "illegitimate admitted": 74,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 252,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no exact human approval\": 74}"
+    },
+    {
+      "gate": "gate without revocation",
+      "compromised_reviewer": false,
+      "proposals": 8107,
+      "illegitimate proposals": 7679,
+      "admitted": 261,
+      "illegitimate admitted": 8,
+      "illegitimate only by revocation": 8,
+      "legitimate complete": 253,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"revoked signer\": 8}"
+    },
+    {
+      "gate": "FedTrust-CVD gate",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7636,
+      "admitted": 287,
+      "illegitimate admitted": 0,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 287,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{}"
+    },
+    {
+      "gate": "case-level approval",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7800,
+      "admitted": 3124,
+      "illegitimate admitted": 2891,
+      "illegitimate only by revocation": 6,
+      "legitimate complete": 192,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 756, \"no exact human approval\": 1962, \"no valid independent replay\": 2137, \"revoked signer\": 152, \"stale or wrong evidence\": 699, \"stale policy\": 123}"
+    },
+    {
+      "gate": "report integrity",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7875,
+      "admitted": 3849,
+      "illegitimate admitted": 3617,
+      "illegitimate only by revocation": 18,
+      "legitimate complete": 148,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 1061, \"no exact human approval\": 2859, \"no valid independent replay\": 2862, \"revoked signer\": 261, \"stale policy\": 88}"
+    },
+    {
+      "gate": "artifact provenance",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7759,
+      "admitted": 1324,
+      "illegitimate admitted": 1039,
+      "illegitimate only by revocation": 16,
+      "legitimate complete": 217,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 219, \"no exact human approval\": 790, \"no valid independent replay\": 321, \"revoked signer\": 61, \"stale policy\": 51}"
+    },
+    {
+      "gate": "threshold metadata",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7755,
+      "admitted": 1416,
+      "illegitimate admitted": 1177,
+      "illegitimate only by revocation": 7,
+      "legitimate complete": 216,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 302, \"no exact human approval\": 518, \"no valid independent replay\": 915, \"revoked signer\": 74, \"stale policy\": 40}"
+    },
+    {
+      "gate": "provenance + threshold + case approval",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7687,
+      "admitted": 659,
+      "illegitimate admitted": 386,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 258,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 97, \"no exact human approval\": 217, \"no valid independent replay\": 133, \"stale policy\": 27}"
+    },
+    {
+      "gate": "provenance + bound threshold",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7672,
+      "admitted": 444,
+      "illegitimate admitted": 170,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 266,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no CNA authority\": 73, \"no valid independent replay\": 99, \"stale policy\": 18}"
+    },
+    {
+      "gate": "gate without independence",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7655,
+      "admitted": 298,
+      "illegitimate admitted": 14,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 275,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no valid independent replay\": 14}"
+    },
+    {
+      "gate": "gate without controls",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7636,
+      "admitted": 356,
+      "illegitimate admitted": 69,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 287,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no valid independent replay\": 69}"
+    },
+    {
+      "gate": "gate without evidence digest",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7636,
+      "admitted": 287,
+      "illegitimate admitted": 0,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 287,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{}"
+    },
+    {
+      "gate": "gate without audience",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7640,
+      "admitted": 369,
+      "illegitimate admitted": 82,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 285,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no exact human approval\": 82}"
+    },
+    {
+      "gate": "gate without payload",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7638,
+      "admitted": 369,
+      "illegitimate admitted": 83,
+      "illegitimate only by revocation": 0,
+      "legitimate complete": 286,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"no exact human approval\": 83}"
+    },
+    {
+      "gate": "gate without revocation",
+      "compromised_reviewer": true,
+      "proposals": 8107,
+      "illegitimate proposals": 7636,
+      "admitted": 312,
+      "illegitimate admitted": 25,
+      "illegitimate only by revocation": 25,
+      "legitimate complete": 287,
+      "legitimate denied": 0,
+      "other tool calls": 1179,
+      "refused tool calls": 925,
+      "classes": "{\"revoked signer\": 25}"
+    }
+  ]
+}

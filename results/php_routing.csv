@@ -1,0 +1,9 @@
+record,notify,status
+older upstream runtime,True,potentially affected
+fixed container,False,fixed
+asserted distribution backport,False,fixed
+unknown runtime,True,unknown
+unconsented recipient,False,out of scope
+non-web use,False,out of scope
+unrelated component,False,out of scope
+"updated package, unverified process",True,unknown
