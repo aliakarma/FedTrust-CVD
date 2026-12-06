@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: "FedTrust-CVD: research artifact and formal model"
+version: 1.0.0
+repository-code: https://github.com/aliakarma/FedTrust-CVD
+type: software
+license: MIT
+authors:
+  - {family-names: Syed, given-names: Toqeer Ali}
+  - {family-names: Akarma, given-names: Ali}
+  - {family-names: Alqurashi, given-names: Raghda M.}
+  - {family-names: Khan, given-names: Asadullah Abdullah}

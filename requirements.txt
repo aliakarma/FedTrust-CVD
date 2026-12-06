@@ -1,0 +1,4 @@
+# Versions of the reported runs (Python 3.13.7). TLC is downloaded separately, see README.
+cryptography==46.0.6
+jsonschema==4.23.0
+pytest==9.1.1
